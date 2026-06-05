@@ -1,0 +1,6 @@
+{
+  "name": "Sauro Bets",
+  "description": "Sauro Bets is a modern real-time sports betting platform featuring live odds, AI match predictions, credit card payment integration, and bet slates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
